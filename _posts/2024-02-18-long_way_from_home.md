@@ -2,7 +2,7 @@
 title: Long Way from Home
 date: 2024-02-18
 layout: song
-categories: incomplete
+categories: finished
 ---
 You wanna take a trip past the edge of town  
 Come on and take a ride with me  
