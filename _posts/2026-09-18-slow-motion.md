@@ -5,7 +5,7 @@ layout: song
 categories: finished
 ---
 
-Yesterday I was a childr, eckless and wild  
+Yesterday I was a child, reckless and wild  
 There was no past to regret or fear of what would happen next  
 Now I'm a complicated man  
 Full of mistakes and mislaid plans
