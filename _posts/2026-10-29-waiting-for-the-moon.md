@@ -2,7 +2,7 @@
 title: Waiting for the Moon
 date: 2026-10-19
 layout: song
-categories: incomplete
+categories: finished
 ---
 Take a fragile thing, see how it breaks  
 Watch as it collapses, see what it takes  
