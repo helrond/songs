@@ -5,10 +5,8 @@ layout: song
 categories: finished
 ---
 
-Yesterday I was a child  
-Reckless and wild  
-There was no past to regret  
-Or fear of what would happen next  
+Yesterday I was a childr, eckless and wild  
+There was no past to regret or fear of what would happen next  
 Now I'm a complicated man  
 Full of mistakes and mislaid plans
 
@@ -20,19 +18,15 @@ Full of mistakes and mislaid plans
   How's it gonna be when it arrives
 </div>
 
-Every year the oceans rise  
-Rivers run dry  
-The seasons change  
-In unusual ways  
+Every year the oceans rise, rivers run dry  
+The seasons change in unusual ways  
 Storms are waiting for your plans  
 Floods are lurking behind dams
 
 <div class="chorus">CHORUS</div>
 
-Starts out ruthless and small  
-Conversations in the hall  
-Then it's everywhere all the time  
-Makes you think you're gonna lose your mind    
+Starts out ruthless and small, conversations in the hall  
+Then it's everywhere all the time, makes you think you're gonna lose your mind    
 Someone's abducted on your street  
 There's executions on TV
 
@@ -41,10 +35,8 @@ There's executions on TV
 <div class="chords">
   Capo V (in F)
   <br/>
-  C<br/>
-  F/C<br/>
-  Am/C<br/>
-  F/G<br/>
+  C/F/C<br/>
+  Am/C/F/G<br/>
   Dm/G<br/>
   Dm/G<br/>
   <br/>
