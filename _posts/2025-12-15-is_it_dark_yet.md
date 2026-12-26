@@ -30,11 +30,12 @@ Maybe we will get there following that tune
 The edges of our vision brightened by the moon  
 
 <div class="chords">
-  Em/D<br/>
-  D/C<br/>
+  Capo IV (in E)
+  Am/G<br/>
+  G/F<br/>
   <br/>
-  G/D/Em<br/>
-  C/G/D/Em/C<br/>
-  G/D/Em/C/G<br/>
-  D/G<br/>
+  C/G/Am<br/>
+  F/C/G/Am/F<br/>
+  C/G/Am/F/C<br/>
+  G/C<br/>
 </div>
