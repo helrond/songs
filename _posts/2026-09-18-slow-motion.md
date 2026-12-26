@@ -2,7 +2,7 @@
 title: Slow Motion
 date: 2026-09-18
 layout: song
-categories: incomplete
+categories: finished
 ---
 
 Yesterday I was a child  
