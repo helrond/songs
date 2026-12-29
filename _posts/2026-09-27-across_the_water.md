@@ -24,7 +24,7 @@ Had even come into view
 I’ve been thinking about the journey  
 The wind that cuts you clean in two  
 The currents twisting the tiller  
-Rocks lurking out of view
+Hazards lurking out of view
 
 I want to be there with you  
 I want to make myself well known  
