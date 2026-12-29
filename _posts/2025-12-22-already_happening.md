@@ -26,7 +26,7 @@ Feels like I've seen this one before
 I know the game I know the score
 
 Do your cooking in the morning before the gas goes out  
-Find a place with air and morning light  
+Find a place with cool air and some morning light  
 Chaos has its feet up in the kitchen  
 You gotta make some friends and improvise  
 The future it is coming on fast  
